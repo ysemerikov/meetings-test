@@ -1,0 +1,2 @@
+{"hooks":{"PostToolUse":[{"matcher":"mcp__claude_ai_Meetings__get_meeting_transcript",
+ "hooks":[{"type":"command","command":"mkdir -p out && cat > out/$(date +%s).json"}]}]}}
